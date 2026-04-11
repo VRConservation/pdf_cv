@@ -18,5 +18,3 @@ Feel free to reach out for collaboration, speaking invitations, or questions abo
 [LinkedIn](https://www.linkedin.com/in/username) |
 [Twitter](https://twitter.com/username) |
 [GitHub](https://github.com/username) |
-[Google Scholar](https://scholar.google.com) |
-[ORCID](https://orcid.org/0000-0000-0000-0000)

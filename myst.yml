@@ -1,10 +1,10 @@
 version: 1
 project:
-  title: Jane Doe
-  description: Personal website of Jane Doe, Assistant Professor at Example University, building open-source tools for data science.
+  title: Vance Russell
+  description: Personal website of Vance Russell, Assistant Professor at Example University, building open-source tools for data science.
   # thumbnail: images/profile-thumbnail.webp
   # authors:
-  #   - name: Jane Doe
+  #   - name: Vance Russell
   #     email: jane.doe@example.com
   #     orcid: 0000-0000-0000-0000
   #     url: https://example.com
@@ -35,11 +35,11 @@ project:
   toc:
     - file: index.md
     - file: pages/about.md
-    - file: pages/research.md
+    # - file: pages/research.md
     - file: pages/software.md
-    - file: pages/teaching.md
-    - file: pages/talks.md
-    - file: pages/awards.md
+    # - file: pages/teaching.md
+    # - file: pages/talks.md
+    # - file: pages/awards.md
     - file: pages/services.md
     - file: pages/contact.md
     - file: pages/news.md

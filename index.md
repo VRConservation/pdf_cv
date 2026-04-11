@@ -1,7 +1,7 @@
 ---
-title: Jane Doe
-subtitle: Open-Source Software Engineer & Data Scientist
-description: Jane Doe, Assistant Professor at Example University, builds open-source tools for data science and machine learning.
+title: Vance Russell
+subtitle: Forest Ecologist & Data Scientist
+description: Vance Russell, Principal, 3point.xyz.
 # thumbnail: images/profile-thumbnail.webp
 ---
 
@@ -11,7 +11,7 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 :columns: 12 12 4 4
 
 ```{image} logo.png
-:alt: Jane Doe
+:alt: Vance Russell
 :width: 95%
 ```
 
@@ -20,22 +20,17 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 :::{grid-item}
 :columns: 12 12 8 8
 
-**Software Engineer** | **Data Scientist**
+**Forest Ecologist** | **Data Scientist**
 
-[Department of Computer Science](https://example.com/cs), Example University
+223 Lloyd St, Grass Valley, CA 95945
 
-[123 Science Building](https://maps.google.com), Anytown, ST 12345
-
-[jane.doe@example.com](mailto:jane.doe@example.com) | [example.com](https://example.com)
+[vance@3point.xyz](mailto:jane.doe@example.com) | [3point.xyz](https://3point.xyz)
 
 **Research Interests:** Data Science, Machine Learning, Open-Source Software Development, Cloud Computing
 
 [CV (PDF)](cv.pdf) |
-[Google Scholar](https://scholar.google.com) |
-[ORCID](https://orcid.org/0000-0000-0000-0000) |
-[LinkedIn](https://www.linkedin.com/in/username) |
-[GitHub](https://github.com/username) |
-[Twitter](https://twitter.com/username)
+[LinkedIn](https://www.linkedin.com/in/vance-russell-ab596810/) |
+[GitHub](https://github.com/VRConservation) |
 
 :::
 ::::
@@ -50,28 +45,28 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 :link: https://mystmd.org
 ![mystmd](pages/images/myst.webp)
 +++
-**MyST**
+**North Coast Resource Partnership**
 :::
 
 :::{card}
 :link: https://jupyterbook.org
 ![jupyter-book](pages/images/jupyter-book.webp)
 +++
-**Jupyter Book**
+**HELP**
 :::
 
 :::{card}
 :link: https://jupyter.org
 ![jupyter](pages/images/jupyter.webp)
 +++
-**Jupyter**
+**Forest Business Alliance**
 :::
 
 :::{card}
 :link: https://python.org
 ![python](pages/images/python.webp)
 +++
-**Python**
+**Rio Lempa Conservation**
 :::
 
 ::::

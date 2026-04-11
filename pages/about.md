@@ -1,6 +1,6 @@
 ---
 title: About
-description: Biography, education, and academic appointments of Jane Doe.
+description: Biography, education, and academic appointments of Vance Russell.
 keywords:
   - About
   - Biography
@@ -9,8 +9,16 @@ keywords:
 ---
 
 # About
+Vance Russell has nearly 40 years of experience working in forest science & management, rewilding, biodiversity conservation, agricultural landscapes, restoration, and natural resources management. He is a conservation consultant, principal and owner of 3point.xyz. Vance works for various non-profit, state/federal agencies, and private businesses. Vance was the California Director of Programs for the National Forest Foundation, where he managed, led, and funded community forestry projects. Before joining the National Forest Foundation, he was director of Audubon California’s Landowner Stewardship Program, working with farmers and ranchers to restore habitat compatible with existing agricultural operations. He managed the 7,800-acre Bobcat Ranch and 3,000-acre Mayacamas Mountains Reserve in Yolo and Sonoma Counties, California. Vance is the former Board Chair of Groundswell International, a former trustee for the South Downs National Park Trust, and serves on the Rewilding Leadership Council for the Rewilding Institute. Vance received his M.S. degree in Forest Science and Natural Resources Management from Cornell University and a B.A. in Biology from the College of Wooster.
 
-Dr. Jane Doe is an Assistant Professor in the Department of Computer Science at Example University. Her research focuses on developing open-source tools for data science and machine learning. She is the creator and maintainer of several widely used open-source Python packages. Dr. Doe's work bridges software engineering, data science, and artificial intelligence to make large-scale data analytics more accessible, reproducible, and intelligent.
+---
+
+## Experience
+
+| Period | Position | Description
+|--------|----------| ---------- |
+| 2016-present | Owner/Principal, 3point.xyz | Providing a variety of services locally and internationally, including climate change adaptation strategies, wildlands plans, rewilding, technological solutions to managing land, and geospatial data analysis. | 
+| 2010-2016 | California Director, National Forest Foundation | Created program, vision and strategy and led multiple landscape-scale projects to restore and connect people to national forests. |
 
 ---
 
@@ -18,16 +26,13 @@ Dr. Jane Doe is an Assistant Professor in the Department of Computer Science at 
 
 | Year | Degree | Institution | Dissertation/Thesis |
 |------|--------|-------------|---------------------|
-| 2016 | **M.S.** in Computer Science | Example University, USA | *Distributed computing frameworks for data-intensive applications* |
-| 2014 | **B.S.** in Computer Science | Example College, USA | *Efficient algorithms for graph processing* |
-| 2021 | **M.S.** | Natural Resources | Cornell University |
+| 1996 | **M.S.** Natural Resources | Cornell University | *Chimalapas: The golden gourd of conflict in community-based conservation* |
+| 1987 | **B.A.** in Biology | College of Wooster | *Exercise physiology of heat stroke* |
 
 ---
 
-## Appointments
+## Leadership
 
 | Period | Position |
 |--------|----------|
-| 2023--present | Assistant Professor, Department of Computer Science, Example University |
-| 2020--2023 | Postdoctoral Researcher, Data Science Lab, Example Institute |
-| 2018--2020 | Research Assistant, Department of Computer Science, Example University |
+
