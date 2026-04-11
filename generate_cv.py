@@ -245,11 +245,11 @@ def gen_preamble():
 
 #show: resume.with(
   author: (
-    firstname: "Jane",
-    lastname: "Doe",
-    email: "jane.doe@example.com",
+    firstname: "Vance",
+    lastname: "Russell",
+    email: "vance@3point.xyz",
     phone: "(+1) 234-567-8901",
-    homepage: "https://example.com",
+    homepage: "3point.xyz",
     github: "username",
     address: "123 Science Building, Example University, Anytown, ST 12345",
     positions: (

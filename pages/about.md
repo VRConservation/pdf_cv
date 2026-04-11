@@ -18,9 +18,9 @@ Dr. Jane Doe is an Assistant Professor in the Department of Computer Science at 
 
 | Year | Degree | Institution | Dissertation/Thesis |
 |------|--------|-------------|---------------------|
-| 2020 | **Ph.D.** in Computer Science | Example University, USA | *Scalable machine learning for large-scale data analysis* |
 | 2016 | **M.S.** in Computer Science | Example University, USA | *Distributed computing frameworks for data-intensive applications* |
 | 2014 | **B.S.** in Computer Science | Example College, USA | *Efficient algorithms for graph processing* |
+| 2021 | **M.S.** | Natural Resources | Cornell University |
 
 ---
 
